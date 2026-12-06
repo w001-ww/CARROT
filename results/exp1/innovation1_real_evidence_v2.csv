@@ -1,0 +1,10 @@
+evidence,value,说明
+dag_consistent_prior_edges,2,先锋TF→下游靶 方向的先验边（消除环）
+dag_prior_pct_full,0.9998,带 DAG 一致先验时先验边的 |W| 排名百分位
+dag_prior_pct_vanilla,0.9784,无先验时同边的百分位（≈0.5=随机）
+stability_woOT,0.422,3 次 bootstrap 复制间 Spearman 均值
+stability_fullOT,0.419,同协议 + OT 虚拟细胞 400 个
+OT_gain,-0.003,OT 稳定性增益
+AUROC_active_dagprior_full,0.519,活性子集 357 真边，DAG一致先验版
+AUROC_active_vanilla,0.521,同子集无先验
+AUROC_active_Pearson,0.492,同子集无向基线
