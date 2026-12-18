@@ -1,0 +1,5 @@
+method,raw_auroc,raw_dir_acc,centered_auroc,centered_dir_acc,auroc_drop
+CARROT_do,0.6486,0.55,0.6509,0.5241,-0.0022
+Pearson,0.5046,0.3093,0.5247,0.437,-0.0201
+perturbation_mean,0.9301,0.8759,0.5,0.0,0.4301
+obs_vs_mean_obs_spearman,,,,,0.5394

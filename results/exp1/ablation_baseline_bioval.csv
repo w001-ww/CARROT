@@ -1,0 +1,8 @@
+config,AUROC_mean,AUROC_std,说明
+ours_causal_GNN(real),0.523,-,真实数据 TRRUST 金标准 1425 条，TF→基因候选 74146 对
+vanilla_NOTEARS(real),0.522,-,无先验有向消融基线（同一候选空间）
+baseline_Pearson(real),0.520,-,无向相关（同一候选空间）
+ours_sub_RFcomparable,0.533,-,RF 可例子集（100 靶基因）
+vanilla_NOTEARS_sub,0.532,-,同上子集
+baseline_Pearson_sub,0.539,-,同上子集
+baseline_RF-GRN_sub,0.557,-,GENIE3 风格 RF，同一子集公平对比

@@ -1,0 +1,6 @@
+method,mse_mean,spearman_mean,auroc_mean
+none,0.56472,0.2313,0.5288
+random_interp,0.56666,0.2321,0.5296
+linear_interp,0.58288,0.2332,0.5282
+nearest_neighbor,0.58676,0.2214,0.5247
+OT,0.574,0.2326,0.5247

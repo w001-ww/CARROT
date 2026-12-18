@@ -1,0 +1,7 @@
+evidence,value,说明
+sparse_auroc_woOT,0.502±0.023,每时间点30细胞，3次重采样（357 活性真边）
+sparse_auroc_fullOT,0.516±0.024,同协议 + OT 虚拟细胞
+sparse_OT_auroc_gain,+0.014,OT 的 AUROC 增益
+sparse_stab_woOT,0.460,稀疏场景网络复制间稳定性
+sparse_stab_fullOT,0.472,同协议 + OT
+sparse_OT_stab_gain,+0.012,OT 的稳定性增益

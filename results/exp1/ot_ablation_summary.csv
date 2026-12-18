@@ -1,0 +1,6 @@
+protocol,method,n,auroc_mean,auroc_sd,auroc_ci_lo,auroc_ci_hi,gain_vs_none,wilcoxon_p_vs_none,stability
+sparse30_10seeds,none,10,0.512,0.0139,0.5021,0.5219,0.0,1.0,0.4588
+sparse30_10seeds,random_interp,10,0.5096,0.016,0.4981,0.5211,-0.0024,0.625,0.4702
+sparse30_10seeds,linear_interp,10,0.513,0.0127,0.5039,0.5221,0.001,0.50781,0.4729
+sparse30_10seeds,nearest_neighbor,10,0.5097,0.0144,0.4993,0.52,-0.0023,0.55664,0.2212
+sparse30_10seeds,OT,10,0.5139,0.0095,0.5071,0.5207,0.0019,0.55664,0.4691

@@ -1,0 +1,16 @@
+﻿metric,value,说明
+n_gold_edges,1425,TRRUST v2 小鼠边在 567 基因面板上的子图
+n_scc_nontrivial,1,非平凡强连通分量个数
+n_genes_in_scc,86,位于强连通分量内的基因数
+n_cyclic_edges,313,环状边（两端点同处一个 SCC）
+n_acyclic_edges,1112,无环边
+mean_pct_cyclic_full,0.506,全矩阵口径平均秩百分位（环状）
+mean_pct_acyclic_full,0.5005,全矩阵口径平均秩百分位（无环）
+diff_full,0.0055,环状 − 无环
+perm_p_full,0.758,置换检验（2000 次，双侧）
+mean_pct_cyclic_cand,0.5263,候选空间口径平均秩百分位（环状）
+mean_pct_acyclic_cand,0.522,候选空间口径平均秩百分位（无环）
+diff_cand,0.0042,环状 − 无环
+perm_p_cand,0.832,置换检验（2000 次，双侧）
+auroc_cyclic_cand,0.5264,候选空间内环状边恢复 AUROC
+auroc_acyclic_cand,0.5224,候选空间内无环边恢复 AUROC

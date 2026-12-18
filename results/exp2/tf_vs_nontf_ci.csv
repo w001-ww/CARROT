@@ -1,0 +1,17 @@
+group,method,metric,n,mean,sd,ci95_lo,ci95_hi
+TF,RF-GRN,auroc,12,0.554,0.0168,0.5433,0.5647
+TF,RF-GRN,spearman,12,-0.1252,0.0508,-0.1575,-0.0929
+TF,ours_do,dir_acc,12,0.5448,0.0811,0.4932,0.5963
+TF,ours_do,auroc,12,0.6191,0.0427,0.5919,0.6462
+TF,ours_do,spearman,12,0.0716,0.0506,0.0395,0.1038
+TF,pearson,dir_acc,12,0.2515,0.2064,0.1204,0.3827
+TF,pearson,auroc,12,0.4937,0.0162,0.4834,0.504
+TF,pearson,spearman,8,0.0259,0.0418,-0.009,0.0609
+nonTF,RF-GRN,auroc,18,0.5615,0.0359,0.5436,0.5794
+nonTF,RF-GRN,spearman,18,-0.0648,0.0687,-0.0989,-0.0306
+nonTF,ours_do,dir_acc,18,0.5576,0.1148,0.5005,0.6147
+nonTF,ours_do,auroc,18,0.6762,0.0577,0.6475,0.7049
+nonTF,ours_do,spearman,18,0.0237,0.1075,-0.0298,0.0771
+nonTF,pearson,dir_acc,18,0.323,0.0639,0.2913,0.3548
+nonTF,pearson,auroc,18,0.501,0.0383,0.482,0.5201
+nonTF,pearson,spearman,18,-0.0125,0.045,-0.0349,0.0098

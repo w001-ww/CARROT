@@ -1,0 +1,6 @@
+method,value,note
+DAGMA-linear,0.5170,log-det 无环约束，中心路径；同数据/同面板/同金标准
+vanilla_NOTEARS,0.5219,tr(exp(W∘W)) 无环约束，ALM；同协议复算锚点
+CARROT_full,0.5234,软先验 + NOTEARS；存档 W_full
+top500_jaccard_DAGMA_NOTEARS,0.4948,结构一致性
+top500_jaccard_DAGMA_CARROT,0.4970,结构一致性

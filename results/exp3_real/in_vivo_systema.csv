@@ -1,0 +1,7 @@
+network,raw_auroc,centered_auroc,auroc_drop
+no_adapt,0.5036,0.5575,-0.0539
+CORAL_mixed,0.6803,0.5913,0.089
+CORAL_cond_7d_SA6,0.6844,0.5975,0.0869
+CORAL_cond_7d_ctrl,0.6937,0.6227,0.0709
+CORAL_cond_50d_SA6,0.6791,0.6249,0.0542
+CORAL_cond_50d_ctrl,0.6801,0.5917,0.0884

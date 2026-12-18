@@ -1,0 +1,8 @@
+item,value,note
+top300_shared_Wt_vs_CORAL,0.16,48/300 条体内参照 top 边在 CORAL 网络 top 边中
+top300_shared_Wt_vs_noadapt,0.2133,64/300 条，直接迁移对照
+hub_top15_overlap,0.2667,体内参照与 CORAL 网络 top-15 出度 hub 重叠比例
+hub_Wt_top15,,"Itm2a, Igfbp7, Pltp, Hspb1, Ly6e, Bsg, Tmsb4x, Ly6a, Junb, Clu, Lgmn, Aldoc, Cst3, Ckb, Crip2"
+hub_CORAL_top15,,"Rpl41, Rpl32, Rpl13, Rplp1, Rps4x, Bsg, Rps5, Pltp, Rps24, Rps20, Igfbp7, Rpl37, Tmsb4x, Rps23, Rplp0"
+shared_hubs,,"Bsg, Igfbp7, Pltp, Tmsb4x"
+core_genes_present,,"Pou5f1, Sox2, Nanog, Klf4, Esrrb"
